@@ -8,7 +8,7 @@ Open the resulting HTTPS site on your iPhone (Safari → Share → Add to Home S
 
 ## Workflow
 1. Equipment → Add: enter name, category, and quantity; each asset receives a unique JPT identifier.
-2. Select equipment → Labels: print the universal 30 × 20 mm QR asset sticker. Choose Register & print label to open it immediately. Export the native 203 DPI PNG and import into the NIIMBOT B1 app, selecting 30 × 20 mm label stock. Test sample labels before marking all equipment. AirPrint is available only for compatible printers.
+2. Select equipment → Labels: print the universal 29 × 25 mm QR asset sticker on Brother DK-2211 29 mm continuous film. Register & print opens the system AirPrint dialog immediately. Connect an AirPrint-compatible label printer to the same Wi-Fi network. Verify custom label dimensions and cut length with a physical test; browser/printer drivers may not honor CSS paper sizes. No image import is required.
 3. Events → New: enter the name and date.
 4. Scan → Load-out: use the rear camera, Bluetooth HID scanner paired as a keyboard (Enter suffix), or manual code entry. Select the event first.
 5. Scan → Return: select good/damaged and enter a note before scanning. Outstanding gear remains on the event manifest; close an event or reopen to record late returns.
@@ -25,7 +25,7 @@ Local data is browser-specific. Do not clear Safari website data without exporti
 6. Team members see the same inventory and events, including who loaded and returned equipment. Online changes trigger realtime refresh with five-second polling fallback. Offline edits queue locally. Independent changes are merged by unique record ID; conflicting edits are not silently overwritten. Export local data before resolving any conflict.
 7. To migrate local inventory, export JSON in local mode, sign into the team account, and import once. Import replaces the team inventory, so coordinate with crew. Export regular backups.
 
-Cloud setup and real iPhone/scanner/printing compatibility require verification. Local storage is not encrypted by the application; protect your device. CDN dependencies are pinned and cached best-effort, and may need one successful online load. The universal 30 × 20 mm layout is intended for a single label per page.
+Cloud setup and real iPhone/scanner/printing compatibility require verification. Local storage is not encrypted by the application; protect your device. CDN dependencies are pinned and cached best-effort, and may need one successful online load. The universal 29 × 25 mm layout is intended for a single label per page.
 
 ## Source
 - index.html: responsive app, scan flows, label printing, local storage and Supabase integration
